@@ -1,0 +1,7 @@
+# Ignore everything first
+**
+
+# Allow only what is needed
+!tools/
+!requirements.txt
+!songId.py
