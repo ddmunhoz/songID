@@ -1,0 +1,12 @@
+# Ignore everything
+**
+
+# Allow only what is needed
+!tools/**
+!requirements.txt
+!songId.py
+!Dockerfile
+
+# re-ignore junk inside allowed directories
+**/__pycache__
+**/*.pyc
